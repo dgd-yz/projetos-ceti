@@ -1,0 +1,64 @@
+# Node
+node_modules/
+npm-debug.log*
+.yarn-integrity
+package-lock.json
+.pnp.*
+.pnpm-debug.log
+
+# Next.js
+.next/
+out/
+build/
+dist/
+
+# Env files
+.env
+.env.*.local
+.env.local
+
+# TypeScript
+*.tsbuildinfo
+
+# Editor directories and files
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+logs/
+*.log
+
+# Coverage & caches
+coverage/
+.cache/
+.parcel-cache/
+
+# Misc
+.sass-cache/
+*.tgz
+
+# Optional: lockfiles from other package managers (if you use pnpm keep pnpm-lock.yaml)
+# If you use npm (not pnpm), remove this line
+package-lock.json
+
+# Next build traces
+.next/**/trace
+
+# Local Next dev artifacts
+.next/trace
+
+# Storybook
+.storybook/
+
+# Jetbrains
+*.iml
+
+# End of file
