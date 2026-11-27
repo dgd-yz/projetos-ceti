@@ -84,7 +84,7 @@ export default function Home() {
       description: 'Site Malaquias Ribeiro Damasceno',
       image: '/max.png',
       students: ['Max Ciel', 'Adrian', 'Ualisson', 'Italo'],
-      url: 'https://ceti-malaquias.netlify.app/',
+      url: 'https://ceti-malaquias.vercel.app/',
       color: 'from-emerald-400 to-emerald-500'
     },
     {
