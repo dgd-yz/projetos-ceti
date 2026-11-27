@@ -1,4 +1,5 @@
 import { ClassCard } from '@/components/class-card'
+import { ProjectCard } from '@/components/project-card'
 
 export default function Home() {
   const yearA = [
@@ -97,6 +98,41 @@ export default function Home() {
     },
   ]
 
+  const year2 = [
+    {
+      id: 11,
+      name: 'PLAYMAX',
+      description: 'Plataforma de jogos e diversão digital',
+      image: '/playmax.png',
+      url: 'https://playmax.dgdlabs.com.br',
+      color: 'from-green-500 to-emerald-600'
+    },
+    {
+      id: 12,
+      name: 'Interbets',
+      description: 'App de torneios, ranking e jogos',
+      image: '/interbets.png',
+      url: 'https://interbets.dgdlabs.com.br',
+      color: 'from-emerald-600 to-green-700'
+    },
+    {
+      id: 13,
+      name: 'Catálogo Internacional',
+      description: 'Portal de importação direta',
+      image: '/catalogo.webp',
+      url: 'https://catalago.dgdlabs.com.br',
+      color: 'from-orange-500 to-red-600'
+    },
+    {
+      id: 14,
+      name: 'Original Distribuidora',
+      description: 'Sistema de gestão para distribuição de bebidas',
+      image: '/distribuidora.webp',
+      url: 'https://distribuidora.dgdlabs.com.br',
+      color: 'from-amber-500 to-orange-600'
+    },
+  ]
+
   return (
     <main className="min-h-screen bg-gradient-to-br from-slate-50 to-slate-100 py-12 px-4">
       <div className="max-w-2xl mx-auto">
@@ -124,6 +160,15 @@ export default function Home() {
           <div className="space-y-6">
             {yearB.map((group) => (
               <ClassCard key={group.id} {...group} />
+            ))}
+          </div>
+        </section>
+
+        <section className="mt-12">
+          <h2 className="text-2xl font-bold text-slate-900 mb-6">Projetos do 2º Ano</h2>
+          <div className="space-y-6">
+            {year2.map(({ id, ...project }) => (
+              <ProjectCard key={id} {...project} />
             ))}
           </div>
         </section>
